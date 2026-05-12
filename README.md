@@ -4,10 +4,6 @@
   DevOps / SRE-oriented developer focused on Linux, Docker, CI/CD and production-like infrastructure.
 </p>
 
-<p align="center">
-  <a href="https://github.com/XYTRAX9">GitHub</a>
-</p>
-
 ---
 
 ## About me
@@ -17,6 +13,8 @@ I'm a student of Information Systems and Programming, moving towards DevOps/SRE 
 I like working close to infrastructure: containers, deployment pipelines, Linux systems, backend services and the operational side of software.
 
 My main interest is not only writing code, but understanding how services are built, shipped, deployed, monitored and fixed.
+
+I use macOS as my main workstation OS and Linux as the main environment for deployment, servers and infrastructure practice.
 
 Currently I’m focused on:
 
@@ -117,3 +115,10 @@ Right now I’m improving my practical DevOps/SRE skills through projects that a
 - working with VPS/VDS environments
 - improving project documentation
 - learning how infrastructure behaves outside of local development
+
+---
+
+## Contact
+
+- GitHub: [@XYTRAX9](https://github.com/XYTRAX9)
+- Telegram: [@Kodjumba](https://t.me/Kodjumba)
