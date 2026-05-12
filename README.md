@@ -53,6 +53,7 @@ Currently I’m focused on:
 ### Tools
 
 ![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)
+![Vim](https://img.shields.io/badge/Vim-111111?style=for-the-badge&logo=vim&logoColor=white)
 
 ---
 
