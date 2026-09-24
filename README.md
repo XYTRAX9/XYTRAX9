@@ -47,8 +47,7 @@ Currently I’m focused on:
 ### Workstation
 
 ![macOS](https://img.shields.io/badge/macOS-111111?style=for-the-badge&logo=apple&logoColor=white)
-![JetBrains](https://img.shields.io/badge/JetBrains-111111?style=for-the-badge&logo=jetbrains&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-111111?style=for-the-badge&logo=neovim&logoColor=white)
 
 ### Tools
 
@@ -123,6 +122,4 @@ Right now I’m improving my practical DevOps/SRE skills through projects that a
 ---
 
 ## Contact
-
-- GitHub: [@XYTRAX9](https://github.com/XYTRAX9)
 - Telegram: [@Kodjumba](https://t.me/Kodjumba)
